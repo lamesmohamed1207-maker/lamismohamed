@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lamees Morgan | UI/UX Designer </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #0d9488 0%, #0f172a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .step-card {
+            transition: all 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-10px);
+            border-color: #0d9488;
+        }
+
+        .project-card img {
+            transition: transform 0.5s ease;
+        }
+
+        .project-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .medical-grid {
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tight flex items-center gap-2">
+                <span class="bg-teal-600 text-white w-8 h-8 flex items-center justify-center rounded-lg shadow-lg shadow-teal-200">L</span>
+                <span>Lamees Morgan</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-sm">
+                <a href="#home" class="hover:text-teal-600 transition">Home</a>
+                <a href="#philosophy" class="hover:text-teal-600 transition">Philosophy</a>
+                <a href="#work" class="hover:text-teal-600 transition">Projects</a>
+                <a href="#skills" class="hover:text-teal-600 transition">Toolkit</a>
+                <a href="#contact" class="bg-teal-600 text-white px-5 py-2 rounded-full hover:bg-teal-700 transition shadow-lg shadow-teal-100">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-6 medical-grid">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-3/5">
+                <span class="inline-block px-4 py-1.5 bg-teal-100 text-teal-700 rounded-full text-xs font-bold uppercase tracking-wider mb-6">
+                    UI/UX Designer •  2024
+                </span>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
+                    Where Scientific <span class="gradient-text">Precision</span> Meets Human Design.
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-xl leading-relaxed">
+                    Hi, I’m Lamees Morgan. A UI/UX Designer and Veterinarian who diagnoses digital problems and crafts evidence-based solutions.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#work" class="bg-slate-900 text-white px-8 py-4 rounded-2xl font-semibold hover:shadow-xl transition flex items-center gap-2">
+                        View My Projects <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </a>
+                    <a href="#" class="border border-slate-300 px-8 py-4 rounded-2xl font-semibold hover:bg-white transition flex items-center gap-2">
+                        Download CV <i class="fa-solid fa-download text-sm"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-2/5 flex justify-center">
+                <div class="relative w-72 h-[360px] md:w-[400px] md:h-[500px]">
+                    <!-- Decorative background element -->
+                    <div class="absolute inset-0 bg-teal-200 rounded-[2.5rem] blur-3xl opacity-20 animate-pulse"></div>
+                    <!-- Photo Container -->
+                    <div class="absolute inset-0 bg-white rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white">
+                        <img src="lamis.jpg" alt="Lamees Morgan" class="w-full h-full object-cover object-top" >
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-16 items-center">
+                <div class="md:w-1/2">
+                    <h2 class="text-sm font-bold text-teal-600 uppercase tracking-widest mb-4">The Clinical Approach</h2>
+                    <h3 class="text-4xl font-bold mb-6 leading-tight">I don’t just 'draw' screens. I treat every project as a <span class="text-teal-600">diagnosis</span>.</h3>
+                    <p class="text-slate-600 text-lg leading-relaxed mb-6">
+                        Coming from a medical background, my design process is rooted in analysis and empathy. I look past the visual aesthetics to heal the underlying user experience.
+                    </p>
+                </div>
+                <div class="md:w-1/2 grid gap-6">
+                    <!-- Step 1 -->
+                    <div class="step-card flex gap-6 p-6 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="flex-shrink-0 w-12 h-12 bg-teal-100 text-teal-600 rounded-xl flex items-center justify-center font-bold text-xl">1</div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-1 italic">Symptoms</h4>
+                            <p class="text-slate-600 text-sm">I identify user frustrations through deep empathy, stakeholder interviews, and behavioral research.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="step-card flex gap-6 p-6 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="flex-shrink-0 w-12 h-12 bg-slate-200 text-slate-700 rounded-xl flex items-center justify-center font-bold text-xl">2</div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-1 italic">Diagnosis</h4>
+                            <p class="text-slate-600 text-sm">I analyze the core problem and structure the information architecture to ensure a logical flow.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="step-card flex gap-6 p-6 rounded-2xl bg-teal-600 text-white shadow-xl shadow-teal-100">
+                        <div class="flex-shrink-0 w-12 h-12 bg-white/20 text-white rounded-xl flex items-center justify-center font-bold text-xl">3</div>
+                        <div>
+                            <h4 class="font-bold text-xl mb-1 italic">The Cure</h4>
+                            <p class="text-teal-50/80 text-sm">I design clean, functional, and evidence-based interfaces that improve user well-being and business health.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="work" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 italic text-slate-900">Selected Case Studies</h2>
+                <p class="text-slate-500">Quality over quantity. Proven digital solutions.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Project 1 -->
+                <div class="project-card group">
+                    <div class="rounded-3xl overflow-hidden mb-8 shadow-xl bg-white p-4 transition-all group-hover:shadow-2xl">
+                        <div class="aspect-video rounded-2xl overflow-hidden bg-slate-100 relative">
+                            <img src="first-ps.png" alt="VetConnect App" class="w-full h-full">
+                        </div>
+                    </div>
+                    <div class="px-2">
+                        <div class="flex items-center gap-3 mb-3 text-xs font-bold text-teal-600 uppercase tracking-tighter">
+                            <span>Mobile App</span> • <span>HealthTech</span>
+                        </div>
+                        <h3 class="text-3xl font-bold mb-4">VetConnect App</h3>
+                        <div class="space-y-4 mb-6">
+                            <p class="text-slate-600"><strong>The Problem:</strong> Pet owners struggle to track medical history or book urgent appointments in a high-stress environment.</p>
+                            <p class="text-slate-600"><strong>The Cure:</strong> A streamlined scheduling interface that reduced booking time by <strong>30%</strong> through intuitive IA.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium">User Personas</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium">Empathy Maps</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium">Wireframing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card group">
+                    <div class="rounded-3xl overflow-hidden mb-8 shadow-xl bg-white p-4 transition-all group-hover:shadow-2xl">
+                        <div class="aspect-video rounded-2xl overflow-hidden bg-slate-100 relative">
+                            <img src="landing page 2.jpg" alt="E-commerce Project" class="w-full h-full">
+                        </div>
+                    </div>
+                    <div class="px-2">
+                        <div class="flex items-center gap-3 mb-3 text-xs font-bold text-teal-600 uppercase tracking-tighter">
+                            <span>Web Design</span> • <span>E-commerce</span>
+                        </div>
+                        <h3 class="text-3xl font-bold mb-4">Checkout Optimization</h3>
+                        <div class="space-y-4 mb-6">
+                            <p class="text-slate-600"><strong>The Problem:</strong> High bounce rate during the checkout process due to complex information architecture and visual clutter.</p>
+                            <p class="text-slate-600"><strong>The Cure:</strong> A simplified 3-step checkout flow with a focus on a "Clean UI" and cognitive load reduction.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium">IA Audit</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium">A/B Testing</span>
+                            <span class="px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-medium">Prototype</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 bg-slate-900 text-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <h2 class="text-4xl font-bold mb-16 text-center italic">The Specialist's Toolkit</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Design -->
+                <div class="bg-slate-800/50 p-8 rounded-3xl border border-slate-700">
+                    <i class="fa-solid fa-pen-nib text-teal-400 text-3xl mb-6"></i>
+                    <h4 class="text-xl font-bold mb-4">Design</h4>
+                    <ul class="space-y-3 text-slate-400">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> UI Design</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> UX Research</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> Wireframing</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> Prototyping</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> Design Systems</li>
+                    </ul>
+                </div>
+                <!-- Analytical -->
+                <div class="bg-slate-800/50 p-8 rounded-3xl border border-slate-700">
+                    <i class="fa-solid fa-chart-line text-teal-400 text-3xl mb-6"></i>
+                    <h4 class="text-xl font-bold mb-4">Analytical</h4>
+                    <ul class="space-y-3 text-slate-400">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> User Testing</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> Problem Solving</li>
+                    </ul>
+                </div>
+                <!-- Tools -->
+                <div class="bg-slate-800/50 p-8 rounded-3xl border border-slate-700">
+                    <i class="fa-solid fa-screwdriver-wrench text-teal-400 text-3xl mb-6"></i>
+                    <h4 class="text-xl font-bold mb-4">Tools</h4>
+                    <ul class="space-y-3 text-slate-400">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> Figma</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> Adobe XD</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> Miro / FigJam</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> Adobe Photoshop</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-500 text-xs"></i> Adobe Illustrator</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="py-24 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center">Background & Credentials</h2>
+            <div class="space-y-12">
+                <div class="flex flex-col md:flex-row gap-6 border-l-4 border-teal-600 pl-8 relative">
+                    <div class="absolute w-4 h-4 bg-teal-600 rounded-full -left-[10px] top-0"></div>
+                    <div class="md:w-1/3">
+                        <span class="text-teal-600 font-bold">2025 - Present</span>
+                        <h4 class="font-bold text-slate-900">UI/UX Designer</h4>
+                        <p class="text-slate-400 text-sm italic">Freelance / Part-time</p>
+                    </div>
+                    <div class="md:w-2/3">
+                        <p class="text-slate-600">Helping brands translate complex requirements into clean digital experiences. Focused on user research and logical information structuring.</p>
+                    </div>
+                </div>
+                 <div class="flex flex-col md:flex-row gap-6 border-l-4 border-slate-200 pl-8 relative">
+                    <div class="absolute w-4 h-4 bg-slate-200 rounded-full -left-[10px] top-0"></div>
+                    <div class="md:w-1/3">
+                        <span class="text-slate-500 font-bold">Graduated 2026</span>
+                        <h4 class="font-bold text-slate-900">UI/UX Designer</h4>
+                        <p class="text-slate-400 text-sm italic">depi</p> 
+                    </div>
+                    <div class="md:w-2/3">
+                        <p class="text-slate-600">Mastered UI/UX design principles and methodologies using Figma, Adobe xd, Adobe photoshop, Adobe illustrator & Miro.</p>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row gap-6 border-l-4 border-slate-200 pl-8 relative">
+                    <div class="absolute w-4 h-4 bg-slate-200 rounded-full -left-[10px] top-0"></div>
+                    <div class="md:w-1/3">
+                        <span class="text-slate-500 font-bold">Graduated 2024</span>
+                        <h4 class="font-bold text-slate-900">Veterinarian</h4>
+                        <p class="text-slate-400 text-sm italic">Medical Background</p>
+                    </div>
+                    <div class="md:w-2/3">
+                        <p class="text-slate-600">Mastered clinical precision, working under high pressure, and developing deep empathy for patients and owners alike—skills directly applied to Human-Centered Design.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6 italic">Ready to start a diagnosis on your next big idea?</h2>
+            <p class="text-slate-500 mb-12">Let's build a digital journey together.</p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 mb-16">
+                <a href="mailto:lamismohamed1207@gmail.com" class="flex items-center gap-3 px-8 py-4 bg-white rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <i class="fa-solid fa-envelope text-teal-600"></i>
+                    <span class="font-bold">Email Me</span>
+                </a>
+                <a href="https://wa.me/201553249158?text=Hello%20i%20want%20to%20work%20with%20you" class="flex items-center gap-3 px-8 py-4 bg-white rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+                    <i class="fa-brands fa-whatsapp text-green-500"></i>
+                    <span class="font-bold">WhatsApp</span>
+                </a>
+            </div>
+            
+            <div class="flex justify-center space-x-8 text-3xl text-slate-300">
+                <a href="https://www.linkedin.com/in/lames-mohamed-484676401/" class="hover:text-teal-600 transition"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.behance.net/lameesmorgan" class="hover:text-teal-600 transition"><i class="fa-brands fa-behance"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-100 text-center text-slate-400 text-sm bg-white">
+        <p>&copy; 2026 Lamees Morgan. Built with Scientific Precision & Design Empathy.</p>
+    </footer>
+
+</body>
+</html>
